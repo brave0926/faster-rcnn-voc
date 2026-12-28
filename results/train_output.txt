@@ -1,0 +1,259 @@
+anchors=default  device=NVIDIA GeForce RTX 4090  train images=5011  test images=4952
+epoch  0  iter    0/627  loss 3.7702  lr 0.000010
+epoch  0  iter  100/627  loss 0.6653  lr 0.002008
+epoch  0  iter  200/627  loss 0.4575  lr 0.004006
+epoch  0  iter  300/627  loss 0.3426  lr 0.006004
+epoch  0  iter  400/627  loss 0.4987  lr 0.008002
+epoch  0  iter  500/627  loss 0.3135  lr 0.010000
+epoch  0  iter  600/627  loss 0.4590  lr 0.010000
+epoch  0  iter  626/627  loss 0.2532  lr 0.010000
+epoch  0  done in 122 s  loss 0.6388  loss_classifier 0.3528  loss_box_reg 0.1981  loss_objectness 0.0738  loss_rpn_box_reg 0.0141
+epoch  1  iter    0/627  loss 0.6506  lr 0.010000
+epoch  1  iter  100/627  loss 0.3461  lr 0.010000
+epoch  1  iter  200/627  loss 0.4881  lr 0.010000
+epoch  1  iter  300/627  loss 0.5448  lr 0.010000
+epoch  1  iter  400/627  loss 0.4580  lr 0.010000
+epoch  1  iter  500/627  loss 0.1918  lr 0.010000
+epoch  1  iter  600/627  loss 0.4331  lr 0.010000
+epoch  1  iter  626/627  loss 0.3217  lr 0.010000
+epoch  1  done in 122 s  loss 0.4387  loss_classifier 0.1896  loss_box_reg 0.2167  loss_objectness 0.0206  loss_rpn_box_reg 0.0118
+epoch  1  mAP 0.4356  mAP_area 0.4244  eval time 65 s
+epoch  2  iter    0/627  loss 0.3458  lr 0.010000
+epoch  2  iter  100/627  loss 0.6158  lr 0.010000
+epoch  2  iter  200/627  loss 0.3227  lr 0.010000
+epoch  2  iter  300/627  loss 0.3630  lr 0.010000
+epoch  2  iter  400/627  loss 0.3876  lr 0.010000
+epoch  2  iter  500/627  loss 0.2082  lr 0.010000
+epoch  2  iter  600/627  loss 0.6985  lr 0.010000
+epoch  2  iter  626/627  loss 0.6110  lr 0.010000
+epoch  2  done in 122 s  loss 0.3884  loss_classifier 0.1558  loss_box_reg 0.2060  loss_objectness 0.0159  loss_rpn_box_reg 0.0106
+epoch  3  iter    0/627  loss 0.3442  lr 0.010000
+epoch  3  iter  100/627  loss 0.3086  lr 0.010000
+epoch  3  iter  200/627  loss 0.4871  lr 0.010000
+epoch  3  iter  300/627  loss 0.1740  lr 0.010000
+epoch  3  iter  400/627  loss 0.5921  lr 0.010000
+epoch  3  iter  500/627  loss 0.4367  lr 0.010000
+epoch  3  iter  600/627  loss 0.2453  lr 0.010000
+epoch  3  iter  626/627  loss 0.3942  lr 0.010000
+epoch  3  done in 122 s  loss 0.3535  loss_classifier 0.1365  loss_box_reg 0.1944  loss_objectness 0.0129  loss_rpn_box_reg 0.0096
+epoch  3  mAP 0.5774  mAP_area 0.5850  eval time 63 s
+epoch  4  iter    0/627  loss 0.3698  lr 0.010000
+epoch  4  iter  100/627  loss 0.5489  lr 0.010000
+epoch  4  iter  200/627  loss 0.3081  lr 0.010000
+epoch  4  iter  300/627  loss 0.3011  lr 0.010000
+epoch  4  iter  400/627  loss 0.2596  lr 0.010000
+epoch  4  iter  500/627  loss 0.4081  lr 0.010000
+epoch  4  iter  600/627  loss 0.2929  lr 0.010000
+epoch  4  iter  626/627  loss 0.3818  lr 0.010000
+epoch  4  done in 125 s  loss 0.3245  loss_classifier 0.1209  loss_box_reg 0.1838  loss_objectness 0.0108  loss_rpn_box_reg 0.0089
+epoch  5  iter    0/627  loss 0.3469  lr 0.010000
+epoch  5  iter  100/627  loss 0.2456  lr 0.010000
+epoch  5  iter  200/627  loss 0.3363  lr 0.010000
+epoch  5  iter  300/627  loss 0.4073  lr 0.010000
+epoch  5  iter  400/627  loss 0.2052  lr 0.010000
+epoch  5  iter  500/627  loss 0.3438  lr 0.010000
+epoch  5  iter  600/627  loss 0.2527  lr 0.010000
+epoch  5  iter  626/627  loss 0.2866  lr 0.010000
+epoch  5  done in 122 s  loss 0.3042  loss_classifier 0.1105  loss_box_reg 0.1760  loss_objectness 0.0092  loss_rpn_box_reg 0.0086
+epoch  5  mAP 0.6713  mAP_area 0.6879  eval time 63 s
+epoch  6  iter    0/627  loss 0.3290  lr 0.010000
+epoch  6  iter  100/627  loss 0.2370  lr 0.010000
+epoch  6  iter  200/627  loss 0.5289  lr 0.010000
+epoch  6  iter  300/627  loss 0.2136  lr 0.010000
+epoch  6  iter  400/627  loss 0.2178  lr 0.010000
+epoch  6  iter  500/627  loss 0.2737  lr 0.010000
+epoch  6  iter  600/627  loss 0.3272  lr 0.010000
+epoch  6  iter  626/627  loss 0.2715  lr 0.010000
+epoch  6  done in 121 s  loss 0.2825  loss_classifier 0.0994  loss_box_reg 0.1670  loss_objectness 0.0080  loss_rpn_box_reg 0.0082
+epoch  7  iter    0/627  loss 0.1593  lr 0.010000
+epoch  7  iter  100/627  loss 0.3754  lr 0.010000
+epoch  7  iter  200/627  loss 0.2997  lr 0.010000
+epoch  7  iter  300/627  loss 0.2524  lr 0.010000
+epoch  7  iter  400/627  loss 0.2543  lr 0.010000
+epoch  7  iter  500/627  loss 0.3467  lr 0.010000
+epoch  7  iter  600/627  loss 0.1614  lr 0.010000
+epoch  7  iter  626/627  loss 0.2026  lr 0.010000
+epoch  7  done in 122 s  loss 0.2652  loss_classifier 0.0906  loss_box_reg 0.1599  loss_objectness 0.0071  loss_rpn_box_reg 0.0077
+epoch  7  mAP 0.6828  mAP_area 0.6985  eval time 63 s
+epoch  8  iter    0/627  loss 0.1805  lr 0.010000
+epoch  8  iter  100/627  loss 0.2330  lr 0.010000
+epoch  8  iter  200/627  loss 0.1873  lr 0.010000
+epoch  8  iter  300/627  loss 0.3529  lr 0.010000
+epoch  8  iter  400/627  loss 0.1734  lr 0.010000
+epoch  8  iter  500/627  loss 0.1919  lr 0.010000
+epoch  8  iter  600/627  loss 0.1249  lr 0.010000
+epoch  8  iter  626/627  loss 0.2019  lr 0.010000
+epoch  8  done in 121 s  loss 0.2504  loss_classifier 0.0844  loss_box_reg 0.1522  loss_objectness 0.0065  loss_rpn_box_reg 0.0074
+epoch  9  iter    0/627  loss 0.1205  lr 0.001000
+epoch  9  iter  100/627  loss 0.2011  lr 0.001000
+epoch  9  iter  200/627  loss 0.1979  lr 0.001000
+epoch  9  iter  300/627  loss 0.1379  lr 0.001000
+epoch  9  iter  400/627  loss 0.3126  lr 0.001000
+epoch  9  iter  500/627  loss 0.1896  lr 0.001000
+epoch  9  iter  600/627  loss 0.2237  lr 0.001000
+epoch  9  iter  626/627  loss 0.1183  lr 0.001000
+epoch  9  done in 121 s  loss 0.2026  loss_classifier 0.0652  loss_box_reg 0.1269  loss_objectness 0.0046  loss_rpn_box_reg 0.0059
+epoch  9  mAP 0.7512  mAP_area 0.7743  eval time 63 s
+epoch 10  iter    0/627  loss 0.1879  lr 0.001000
+epoch 10  iter  100/627  loss 0.1458  lr 0.001000
+epoch 10  iter  200/627  loss 0.1618  lr 0.001000
+epoch 10  iter  300/627  loss 0.1328  lr 0.001000
+epoch 10  iter  400/627  loss 0.1717  lr 0.001000
+epoch 10  iter  500/627  loss 0.1989  lr 0.001000
+epoch 10  iter  600/627  loss 0.2300  lr 0.001000
+epoch 10  iter  626/627  loss 0.2236  lr 0.001000
+epoch 10  done in 121 s  loss 0.1925  loss_classifier 0.0611  loss_box_reg 0.1217  loss_objectness 0.0042  loss_rpn_box_reg 0.0057
+epoch 11  iter    0/627  loss 0.3257  lr 0.001000
+epoch 11  iter  100/627  loss 0.2140  lr 0.001000
+epoch 11  iter  200/627  loss 0.1411  lr 0.001000
+epoch 11  iter  300/627  loss 0.1939  lr 0.001000
+epoch 11  iter  400/627  loss 0.3294  lr 0.001000
+epoch 11  iter  500/627  loss 0.3581  lr 0.001000
+epoch 11  iter  600/627  loss 0.2298  lr 0.001000
+epoch 11  iter  626/627  loss 0.1151  lr 0.001000
+epoch 11  done in 121 s  loss 0.1857  loss_classifier 0.0584  loss_box_reg 0.1180  loss_objectness 0.0039  loss_rpn_box_reg 0.0055
+epoch 11  mAP 0.7494  mAP_area 0.7722  eval time 63 s
+Done in 30.7 min. Final mAP: 74.94% -> runs/default/
+anchors=square  device=NVIDIA GeForce RTX 4090  train images=5011  test images=4952
+epoch  0  iter    0/627  loss 3.8907  lr 0.000010
+epoch  0  iter  100/627  loss 0.5964  lr 0.002008
+epoch  0  iter  200/627  loss 0.3126  lr 0.004006
+epoch  0  iter  300/627  loss 0.2144  lr 0.006004
+epoch  0  iter  400/627  loss 0.4161  lr 0.008002
+epoch  0  iter  500/627  loss 0.3782  lr 0.010000
+epoch  0  iter  600/627  loss 0.2700  lr 0.010000
+epoch  0  iter  626/627  loss 0.3102  lr 0.010000
+epoch  0  done in 171 s  loss 0.5184  loss_classifier 0.2686  loss_box_reg 0.1146  loss_objectness 0.0891  loss_rpn_box_reg 0.0460
+epoch  1  iter    0/627  loss 0.3003  lr 0.010000
+epoch  1  iter  100/627  loss 0.5913  lr 0.010000
+epoch  1  iter  200/627  loss 0.2109  lr 0.010000
+epoch  1  iter  300/627  loss 0.3145  lr 0.010000
+epoch  1  iter  400/627  loss 0.3371  lr 0.010000
+epoch  1  iter  500/627  loss 0.3175  lr 0.010000
+epoch  1  iter  600/627  loss 0.4015  lr 0.010000
+epoch  1  iter  626/627  loss 0.6020  lr 0.010000
+epoch  1  done in 129 s  loss 0.3156  loss_classifier 0.1193  loss_box_reg 0.1261  loss_objectness 0.0346  loss_rpn_box_reg 0.0356
+epoch  1  mAP 0.3465  mAP_area 0.3342  eval time 63 s
+epoch  2  iter    0/627  loss 0.5062  lr 0.010000
+epoch  2  iter  100/627  loss 0.3731  lr 0.010000
+epoch  2  iter  200/627  loss 0.2200  lr 0.010000
+epoch  2  iter  300/627  loss 0.4136  lr 0.010000
+epoch  2  iter  400/627  loss 0.2337  lr 0.010000
+epoch  2  iter  500/627  loss 0.2957  lr 0.010000
+epoch  2  iter  600/627  loss 0.3048  lr 0.010000
+epoch  2  iter  626/627  loss 0.3222  lr 0.010000
+epoch  2  done in 127 s  loss 0.2784  loss_classifier 0.0953  loss_box_reg 0.1246  loss_objectness 0.0275  loss_rpn_box_reg 0.0310
+epoch  3  iter    0/627  loss 0.2502  lr 0.010000
+epoch  3  iter  100/627  loss 0.3720  lr 0.010000
+epoch  3  iter  200/627  loss 0.1558  lr 0.010000
+epoch  3  iter  300/627  loss 0.2331  lr 0.010000
+epoch  3  iter  400/627  loss 0.2301  lr 0.010000
+epoch  3  iter  500/627  loss 0.2642  lr 0.010000
+epoch  3  iter  600/627  loss 0.1797  lr 0.010000
+epoch  3  iter  626/627  loss 0.1557  lr 0.010000
+epoch  3  done in 127 s  loss 0.2514  loss_classifier 0.0810  loss_box_reg 0.1204  loss_objectness 0.0219  loss_rpn_box_reg 0.0281
+epoch  3  mAP 0.5964  mAP_area 0.6055  eval time 62 s
+epoch  4  iter    0/627  loss 0.2279  lr 0.010000
+epoch  4  iter  100/627  loss 0.1206  lr 0.010000
+epoch  4  iter  200/627  loss 0.2688  lr 0.010000
+epoch  4  iter  300/627  loss 0.1790  lr 0.010000
+epoch  4  iter  400/627  loss 0.2373  lr 0.010000
+epoch  4  iter  500/627  loss 0.1111  lr 0.010000
+epoch  4  iter  600/627  loss 0.2564  lr 0.010000
+epoch  4  iter  626/627  loss 0.1089  lr 0.010000
+epoch  4  done in 124 s  loss 0.2382  loss_classifier 0.0749  loss_box_reg 0.1205  loss_objectness 0.0172  loss_rpn_box_reg 0.0256
+epoch  5  iter    0/627  loss 0.2124  lr 0.010000
+epoch  5  iter  100/627  loss 0.1363  lr 0.010000
+epoch  5  iter  200/627  loss 0.1687  lr 0.010000
+epoch  5  iter  300/627  loss 0.1462  lr 0.010000
+epoch  5  iter  400/627  loss 0.1511  lr 0.010000
+epoch  5  iter  500/627  loss 0.1531  lr 0.010000
+epoch  5  iter  600/627  loss 0.4403  lr 0.010000
+epoch  5  iter  626/627  loss 0.1617  lr 0.010000
+epoch  5  done in 126 s  loss 0.2216  loss_classifier 0.0675  loss_box_reg 0.1152  loss_objectness 0.0154  loss_rpn_box_reg 0.0236
+epoch  5  mAP 0.6307  mAP_area 0.6438  eval time 62 s
+epoch  6  iter    0/627  loss 0.2690  lr 0.010000
+epoch  6  iter  100/627  loss 0.1276  lr 0.010000
+epoch  6  iter  200/627  loss 0.1902  lr 0.010000
+epoch  6  iter  300/627  loss 0.0869  lr 0.010000
+epoch  6  iter  400/627  loss 0.0734  lr 0.010000
+epoch  6  iter  500/627  loss 0.1710  lr 0.010000
+epoch  6  iter  600/627  loss 0.2569  lr 0.010000
+epoch  6  iter  626/627  loss 0.1059  lr 0.010000
+epoch  6  done in 124 s  loss 0.2058  loss_classifier 0.0607  loss_box_reg 0.1101  loss_objectness 0.0127  loss_rpn_box_reg 0.0223
+epoch  7  iter    0/627  loss 0.1171  lr 0.010000
+epoch  7  iter  100/627  loss 0.1390  lr 0.010000
+epoch  7  iter  200/627  loss 0.1859  lr 0.010000
+epoch  7  iter  300/627  loss 0.2644  lr 0.010000
+epoch  7  iter  400/627  loss 0.2217  lr 0.010000
+epoch  7  iter  500/627  loss 0.1942  lr 0.010000
+epoch  7  iter  600/627  loss 0.2792  lr 0.010000
+epoch  7  iter  626/627  loss 0.1014  lr 0.010000
+epoch  7  done in 123 s  loss 0.1974  loss_classifier 0.0573  loss_box_reg 0.1083  loss_objectness 0.0111  loss_rpn_box_reg 0.0207
+epoch  7  mAP 0.6981  mAP_area 0.7183  eval time 62 s
+epoch  8  iter    0/627  loss 0.0953  lr 0.010000
+epoch  8  iter  100/627  loss 0.2074  lr 0.010000
+epoch  8  iter  200/627  loss 0.1306  lr 0.010000
+epoch  8  iter  300/627  loss 0.1012  lr 0.010000
+epoch  8  iter  400/627  loss 0.1480  lr 0.010000
+epoch  8  iter  500/627  loss 0.2043  lr 0.010000
+epoch  8  iter  600/627  loss 0.2069  lr 0.010000
+epoch  8  iter  626/627  loss 0.1077  lr 0.010000
+epoch  8  done in 123 s  loss 0.1817  loss_classifier 0.0509  loss_box_reg 0.1018  loss_objectness 0.0096  loss_rpn_box_reg 0.0194
+epoch  9  iter    0/627  loss 0.1401  lr 0.001000
+epoch  9  iter  100/627  loss 0.1666  lr 0.001000
+epoch  9  iter  200/627  loss 0.1214  lr 0.001000
+epoch  9  iter  300/627  loss 0.1598  lr 0.001000
+epoch  9  iter  400/627  loss 0.0623  lr 0.001000
+epoch  9  iter  500/627  loss 0.1031  lr 0.001000
+epoch  9  iter  600/627  loss 0.1171  lr 0.001000
+epoch  9  iter  626/627  loss 0.1422  lr 0.001000
+epoch  9  done in 124 s  loss 0.1596  loss_classifier 0.0433  loss_box_reg 0.0940  loss_objectness 0.0072  loss_rpn_box_reg 0.0151
+epoch  9  mAP 0.7386  mAP_area 0.7600  eval time 62 s
+epoch 10  iter    0/627  loss 0.0970  lr 0.001000
+epoch 10  iter  100/627  loss 0.1327  lr 0.001000
+epoch 10  iter  200/627  loss 0.1265  lr 0.001000
+epoch 10  iter  300/627  loss 0.1994  lr 0.001000
+epoch 10  iter  400/627  loss 0.1320  lr 0.001000
+epoch 10  iter  500/627  loss 0.1649  lr 0.001000
+epoch 10  iter  600/627  loss 0.1282  lr 0.001000
+epoch 10  iter  626/627  loss 0.3183  lr 0.001000
+epoch 10  done in 121 s  loss 0.1521  loss_classifier 0.0407  loss_box_reg 0.0910  loss_objectness 0.0062  loss_rpn_box_reg 0.0142
+epoch 11  iter    0/627  loss 0.2405  lr 0.001000
+epoch 11  iter  100/627  loss 0.1282  lr 0.001000
+epoch 11  iter  200/627  loss 0.1386  lr 0.001000
+epoch 11  iter  300/627  loss 0.0907  lr 0.001000
+epoch 11  iter  400/627  loss 0.1391  lr 0.001000
+epoch 11  iter  500/627  loss 0.0723  lr 0.001000
+epoch 11  iter  600/627  loss 0.1844  lr 0.001000
+epoch 11  iter  626/627  loss 0.4210  lr 0.001000
+epoch 11  done in 120 s  loss 0.1474  loss_classifier 0.0390  loss_box_reg 0.0885  loss_objectness 0.0060  loss_rpn_box_reg 0.0138
+epoch 11  mAP 0.7407  mAP_area 0.7630  eval time 62 s
+Done in 31.9 min. Final mAP: 74.07% -> runs/square/
+# Default vs square anchors
+
+| Anchors | Anchors/position | Params | mAP (11-pt) | mAP (area) | Final loss | RPN box loss | Time (min) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| default | 3 | 41,396,536 | 74.94% | 77.22% | 0.1857 | 0.0055 | 24.4 |
+| square | 1 | 41,393,966 | 74.07% | 76.30% | 0.1474 | 0.0138 | 25.6 |
+
+Losses are averages over the last epoch. Time is training only, without evaluation.
+
+## Largest per-class differences
+
+AP in % (11-point); difference = default − square, in points.
+
+| Better anchors | Class | default AP | square AP | Difference |
+|---|---|---:|---:|---:|
+| default | sofa | 70.1 | 65.3 | +4.7 |
+| default | cow | 81.4 | 77.0 | +4.4 |
+| default | horse | 83.7 | 80.8 | +2.9 |
+| default | tvmonitor | 75.8 | 73.2 | +2.6 |
+| default | aeroplane | 81.3 | 79.2 | +2.1 |
+| square | bicycle | 81.6 | 83.4 | -1.8 |
+| square | sheep | 72.9 | 73.8 | -0.9 |
+| square | car | 85.0 | 85.7 | -0.7 |
+| square | bottle | 63.3 | 63.9 | -0.6 |
+| square | boat | 60.8 | 61.2 | -0.5 |
+
+Saved curves.png, ap.png, results.md
